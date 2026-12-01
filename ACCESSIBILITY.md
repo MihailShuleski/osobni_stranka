@@ -96,23 +96,23 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | TODO | TODO |
-| 3.1.2 | Language of Parts | AA | TODO | TODO |
-| 3.2.1 | On Focus | A | TODO | TODO |
-| 3.2.2 | On Input | A | TODO | TODO |
-| 3.2.3 | Consistent Navigation | AA | TODO | TODO |
-| 3.2.4 | Consistent Identification | AA | TODO | TODO |
-| 3.2.6 | Consistent Help (nové) | A | TODO | TODO |
-| 3.3.1 | Error Identification | A | TODO | TODO |
-| 3.3.2 | Labels or Instructions | A | TODO | TODO |
-| 3.3.3 | Error Suggestion | AA | TODO | TODO |
-| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | TODO | TODO |
-| 3.3.7 | Redundant Entry (nové) | A | TODO | TODO |
-| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | TODO | TODO |
+| 3.1.1 | Language of Page | A | Splněno | <html lang="cs">. |
+| 3.1.2 | Language of Parts | AA | Splněno | Věta „Who did? God did.“ je sice anglicky,ale je to quote a v češtině by neměl ten stejný efekt |
+| 3.2.1 | On Focus | A | Splněno | Zaostření žádný prvek nespouští změnu. |
+| 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou ovládací prvky formuláře. |
+| 3.2.3 | Consistent Navigation | AA | Splněno | Navigace je jediná a na stejném místě v záhlaví. |
+| 3.2.4 | Consistent Identification | AA | Splněno | Stejné prvky jsou pojmenované stejně (stránka má jedinou navigaci). |
+| 3.2.6 | Consistent Help (nové) | A | 	Nevztahuje se | Stránka nemá žádný pomocný mechanismus (kontakt na podporu, chat). |
+| 3.3.1 | Error Identification | A | Nevztahuje se | Žádný formulář, žádné vstupy. |
+| 3.3.2 | Labels or Instructions | A | Nevztahuje se | Žádný formulář. |
+| 3.3.3 | Error Suggestion | AA | Nevztahuje se | Žádný formulář. |
+| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | 	Nevztahuje se | Stránka neukládá ani neodesílá žádná data. |
+| 3.3.7 | Redundant Entry (nové) | A | 	Nevztahuje se | Uživatel nic nevyplňuje. |
+| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | Nevztahuje se | 	Stránka nemá přihlášení. |
 
 ### 4 Robust (robustnost)
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 4.1.2 | Name, Role, Value | A | TODO | TODO |
-| 4.1.3 | Status Messages | AA | TODO | TODO |
+| 4.1.2 | Name, Role, Value | A | Splněno | Používám nativní prvky (a, nav, table, figure), nav má aria-label, nic není vytvořené z div s vlastním chováním. |
+| 4.1.3 | Status Messages | AA | Nevztahuje se | Na stránce se nic nemění samo, nejsou tu stavové zprávy. |
