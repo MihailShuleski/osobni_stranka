@@ -46,26 +46,26 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 1.1.1 | Non-text Content | A | TODO | TODO |
-| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | TODO | TODO |
-| 1.2.2 | Captions (Prerecorded) | A | TODO | TODO |
-| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | TODO | TODO |
-| 1.2.4 | Captions (Live) | AA | TODO | TODO |
-| 1.2.5 | Audio Description (Prerecorded) | AA | TODO | TODO |
-| 1.3.1 | Info and Relationships | A | TODO | TODO |
-| 1.3.2 | Meaningful Sequence | A | TODO | TODO |
-| 1.3.3 | Sensory Characteristics | A | TODO | TODO |
-| 1.3.4 | Orientation | AA | TODO | TODO |
-| 1.3.5 | Identify Input Purpose | AA | TODO | TODO |
-| 1.4.1 | Use of Color | A | TODO | TODO |
-| 1.4.2 | Audio Control | A | TODO | TODO |
-| 1.4.3 | Contrast (Minimum) | AA | TODO | TODO |
-| 1.4.4 | Resize Text | AA | TODO | TODO |
-| 1.4.5 | Images of Text | AA | TODO | TODO |
-| 1.4.10 | Reflow | AA | TODO | TODO |
-| 1.4.11 | Non-text Contrast | AA | TODO | TODO |
-| 1.4.12 | Text Spacing | AA | TODO | TODO |
-| 1.4.13 | Content on Hover or Focus | AA | TODO | TODO |
+| 1.1.1 | Non-text Content | A | Splněno | Všechny obrázky mají popisný alt, po opravě jsou popisy jedinečné. |
+| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | Nevztahuje se | Na stránce není audio ani video. |
+| 1.2.2 | Captions (Prerecorded) | A | Nevztahuje se | Na stránce není video. |
+| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | Nevztahuje se | Na stránce není video |
+| 1.2.4 | Captions (Live) | AA | Nevztahuje se | Žádné živé vysílání. |
+| 1.2.5 | Audio Description (Prerecorded) | AA | Nevztahuje se | Na stránce není video. |
+| 1.3.1 | Info and Relationships | A | Splněno  | Nadpisy h1 až h3, seznam v navigaci, tabulka s caption a th scope, prvky header, nav, main, footer. |
+| 1.3.2 | Meaningful Sequence | A | Splněno | Pořadí v HTML odpovídá vizuálnímu pořadí, nic není přeházeno přes order. |
+| 1.3.3 | Sensory Characteristics | A | Splněno | Žádné pokyny nespoléhají na tvar, barvu ani polohu. |
+| 1.3.4 | Orientation | AA | Splněno | Stránka funguje na výšku i na šířku, orientace není zamčená. |
+| 1.3.5 | Identify Input Purpose | AA | Nevztahuje se | Na stránce není formulář. |
+| 1.4.1 | Use of Color | A | Splněno | Odkazy jsou podtržené, barva není jediný rozlišovač. |
+| 1.4.2 | Audio Control | A | Nevztahuje se | Stránka nepřehrává zvuk. |
+| 1.4.3 | Contrast (Minimum) | AA | Splněno | Kontrast ověřen v DevTools ve světlém i tmavém režimu (text i --link, alespoň 4,5:1). |
+| 1.4.4 | Resize Text | AA | Splněno | Při zvětšení na 200 % nic nezmizí. |
+| 1.4.5 | Images of Text | AA | Splněno | Na stránce není text jako obrázek. |
+| 1.4.10 | Reflow | AA | Splněno | Při 400 % není vodorovný posuvník, obsah se skládá do jednoho sloupce. |
+| 1.4.11 | Non-text Contrast | AA | Splněno | Fokus a odkazy mají kontrast alespoň 3:1, okraje karet jsou jen dekorativní. |
+| 1.4.12 | Text Spacing | AA | Splněno | Test s upravenými rozestupy v DevTools: nic se nepřekrývá ani neořízne. |
+| 1.4.13 | Content on Hover or Focus | AA | Nevztahuje se | Při najetí ani zaostření se nezobrazuje žádný nový obsah. |
 
 ### 2 Operable (ovladatelnost)
 
