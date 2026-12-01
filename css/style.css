@@ -91,7 +91,34 @@ main, .site-header, footer
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --accent: #00408a;
+    --border: #000000;
+  }
+  body, .site-header, main, section, .card {
+    background-image: none;
+  }
+  .card, table, th, td {
+    border: 2px solid var(--border);
+  }
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #000000;
+    --text: #ffffff;
+    --accent: #9fd0ff;
+    --border: #ffffff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
