@@ -8,4 +8,4 @@
 | Omezený pohyb (`prefers-reduced-motion: reduce`) | Vypíná se animace karet, přechody i plynulé rolování, protože pohyb může některým lidem způsobovat nevolnost. |
 | Průhlednost (`prefers-reduced-transparency: reduce`) | Poloprůhledná pozadí a rozostření se nahrazují plnou barvou, aby text nebyl špatně čitelný na proměnlivém pozadí. |
 | Vynucené barvy (`forced-colors: active`) | Okraje a fokus se kreslí systémovými barvami (`CanvasText`, `Highlight`), protože stíny v tomto režimu zmizí. |
-| Kombinace: tmavý režim a vyšší kontrast (`prefers-contrast: more` a `prefers-color-scheme: dark`) | Stránka je černá s bílým textem a bílými okraji, aby vyšší kontrast nepřebil tmavé schéma a nezpůsobil nechtěně bílou stránku. |
+| Kombinace: tmavý režim a vyšší kontrast (`prefers-contrast: more` a `prefers-color-scheme: dark`) | Stránka je černá s bílým textem a bílými okraji, aby vyšší kontrast nepřebil tmavé schéma a nezpůsobil nechtěně bílou stránku. |   
