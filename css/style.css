@@ -6,11 +6,7 @@
   --accent: #1061b1;
   --border: #d0d3d7;
   color-scheme: light dark;
-<<<<<<< HEAD
-  
-=======
-  --link: #006400;
->>>>>>> feature/barvy-b
+  --link: #0645ad;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -127,6 +123,7 @@ a:focus-visible {
     --text: #f3f5f8;
     --accent: #7ab8ff;
     --border: #3a4356;
+     --link: #8ab4ff;
   }
 }
 
@@ -137,6 +134,7 @@ a:focus-visible {
     --text: #000000;
     --accent: #00408a;
     --border: #000000;
+    --link: #00408a;
   }
   body, .site-header, main, section, .card {
     background-image: none;
@@ -162,6 +160,7 @@ a:focus-visible {
     --text: #ffffff;
     --accent: #9fd0ff;
     --border: #ffffff;
+    --link: #9fd0ff;
   }
 }
 
