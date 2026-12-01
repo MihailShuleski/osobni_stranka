@@ -49,7 +49,7 @@ main, .site-header, footer
 
 @media (min-width: 40em) {
   .site-header nav ul {
-    display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     gap: 1rem;
   }

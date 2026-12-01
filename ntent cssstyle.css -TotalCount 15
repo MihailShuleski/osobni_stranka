@@ -1,0 +1,13 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex 879527f..95d60e7 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -28,7 +28,7 @@[m
+     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">[m
+       <h2 id="o-mne-nadpis">O mně</h2>[m
+       <figure>[m
+[31m-        <image src="img/1772913274944.jpg" alt=""></image>[m
+[32m+[m[32m        <img src="img/1772913274944.jpg" alt=""></img>[m
+         <figcaption>Tohle jsem já</figcaption>[m
+       </figure>[m
+       <p>Mám rád kočky.<br>Je mi 18 let.<br>Mám rád svoji rodinu.<br>Hraju handball.<br>Pocházím ze Severní Makedonie. </p>[m
