@@ -15,6 +15,8 @@ body {
   line-height: 1.5;
   background: var(--bg);
   color: var(--text);
+  background-image: linear-gradient(135deg, var(--bg), color-mix(in srgb, var(--accent) 25%, var(--bg)));
+  background-attachment: fixed;
 }
 
 img { 
@@ -26,7 +28,8 @@ main, .site-header, footer
   padding: 1rem; 
 }
 .card {
-  background: var(--surface);
+  background-color: color-mix(in srgb, var(--surface) 70%, transparent);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border);
   border-radius: 0.5rem;
   padding: 1rem;
@@ -130,6 +133,10 @@ a:focus-visible {
     text-decoration: underline;
     text-decoration-thickness: 2px;
   }
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 
@@ -154,7 +161,10 @@ a:focus-visible {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
