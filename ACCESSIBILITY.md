@@ -21,11 +21,12 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
 | --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| prefers-color-scheme: dark | Stránka má tmavé pozadí a světlý text, karty jsou tmavě šedé a odkazy světle modré, text je dobře čitelný. | Ano |
+| prefers-contrast: more | Text je černý na bílém, okraje karet a tabulky jsou silné a černé, odkazy jsou podtržené a pozadí je bez přechodu. | Ano |
+| prefers-reduced-motion: reduce | Karty se objeví hned bez animace, klik na odkaz v navigaci skočí na sekci bez plynulého rolování a odkazy se nepřebarvují postupně. | Ano |
+| prefers-reduced-transparency: reduce | Karty mají plné pozadí bez průsvitnosti a bez rozostření. | Ano |
+| forced-colors: active | Stránka používá systémové barvy, karty i tabulka mají viditelný okraj, odkazy jsou podtržené a při Tabu je vidět obrys fokusu. | Ano |
+| Kombinace: tmavý režim a vyšší kontrast | Stránka je černá s bílým textem a bílými okraji, odkazy jsou světle modré a podtržené, nezůstala bílá. | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
