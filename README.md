@@ -1,3 +1,9 @@
+# Osobní stránka – Mihail Shuleski
+
+Jednostránková osobní stránka (O mně, Projekty, Dovednosti, Kontakt) vytvořená v HTML a CSS jako školní projekt. Je responzivní, přístupná podle WCAG 2.2 úrovně AA a respektuje nastavení uživatele (tmavý režim, vyšší kontrast, omezený pohyb a průhlednost, vynucené barvy).
+
+**Nasazená stránka:** https://mihailshuleski.github.io/osobni_stranka/
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
