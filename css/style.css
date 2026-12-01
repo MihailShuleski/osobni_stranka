@@ -6,7 +6,11 @@
   --accent: #1061b1;
   --border: #d0d3d7;
   color-scheme: light dark;
+<<<<<<< HEAD
   
+=======
+  --link: #006400;
+>>>>>>> feature/barvy-b
 }
 
 *, *::before, *::after { box-sizing: border-box; }
