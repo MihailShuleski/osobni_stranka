@@ -70,6 +70,11 @@ a:focus-visible {
 
 
 
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
 
 
 @media (min-width: 40em) {
@@ -168,5 +173,18 @@ a:focus-visible {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,table,th,td {
+    border: 1px solid CanvasText;
+  }
+  .card {
+    backdrop-filter: none;
+  }
+  a {
+    color: LinkText;
+    text-decoration: underline;
+  }
+  a:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
