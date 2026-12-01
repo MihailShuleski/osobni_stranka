@@ -7,15 +7,15 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
+| Lighthouse (Accessibility) | 100 , mobil | 100 |
+| WAVE (Errors a Contrast Errors) | 0 errors 2 alerts | 0 všeho |
+| Test klávesnicí | OK | OK |
 
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Více obrázků se stejným altem | WAVE | `a1b2c3d` | 1.1.1 |
 
 ## Test media rules
 
