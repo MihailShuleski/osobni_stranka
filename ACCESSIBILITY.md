@@ -71,26 +71,26 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 2.1.1 | Keyboard | A | TODO | TODO |
-| 2.1.2 | No Keyboard Trap | A | TODO | TODO |
-| 2.1.4 | Character Key Shortcuts | A | TODO | TODO |
-| 2.2.1 | Timing Adjustable | A | TODO | TODO |
-| 2.2.2 | Pause, Stop, Hide | A | TODO | TODO |
-| 2.3.1 | Three Flashes or Below Threshold | A | TODO | TODO |
-| 2.4.1 | Bypass Blocks | A | TODO | TODO |
-| 2.4.2 | Page Titled | A | TODO | TODO |
-| 2.4.3 | Focus Order | A | TODO | TODO |
-| 2.4.4 | Link Purpose (In Context) | A | TODO | TODO |
-| 2.4.5 | Multiple Ways | AA | TODO | TODO |
-| 2.4.6 | Headings and Labels | AA | TODO | TODO |
-| 2.4.7 | Focus Visible | AA | TODO | TODO |
-| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | TODO | TODO |
-| 2.5.1 | Pointer Gestures | A | TODO | TODO |
-| 2.5.2 | Pointer Cancellation | A | TODO | TODO |
-| 2.5.3 | Label in Name | A | TODO | TODO |
-| 2.5.4 | Motion Actuation | A | TODO | TODO |
-| 2.5.7 | Dragging Movements (nové) | AA | TODO | TODO |
-| 2.5.8 | Target Size (Minimum) (nové) | AA | TODO | TODO |
+| 2.1.1 | Keyboard | A | Splněno | Všechny odkazy jdou ovládat klávesnicí (test Tab, Enter). |
+| 2.1.2 | No Keyboard Trap | A | Splněno | Při průchodu klávesnicí fokus nikde neuvízne, Shift+Tab vrací zpět. |
+| 2.1.4 | Character Key Shortcuts | A | Nevztahuje se	 | Stránka nemá žádné klávesové zkratky. |
+| 2.2.1 | Timing Adjustable | A | Nevztahuje se | Žádný časový limit. |
+| 2.2.2 | Pause, Stop, Hide | A | Splněno | Animace karet proběhne jednou za 0,6 s, nic se nepohybuje samo ani neaktualizuje. Při prefers-reduced-motion je vypnutá. |
+| 2.3.1 | Three Flashes or Below Threshold | A | Splněno | Na stránce nic nebliká. |
+| 2.4.1 | Bypass Blocks | A | Splněno | Skip link „Přejít na obsah“ vede na main#obsah. |
+| 2.4.2 | Page Titled | A | Splněno | <title>Mihail Shuleski – osobní stránka</title>. |
+| 2.4.3 | Focus Order | A | Splněno | Pořadí fokusu odpovídá pořadí v HTML, žádný tabindex větší než 0. |
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | Texty odkazů (O mně, Projekty, Dovednosti, Kontakt, e-mail) samy říkají, kam vedou. |
+| 2.4.5 | Multiple Ways | AA | Nevztahuje se | Web je jedna stránka, pravidlo se týká sad stránek. |
+| 2.4.6 | Headings and Labels | AA | Splněno | Nadpisy a popisky jasně říkají, co sekce obsahuje. |
+| 2.4.7 | Focus Visible | AA | Splněno | Fokus je vidět díky a:focus-visible s obrysem. |
+| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | Splněno | Na stránce není lepivá hlavička ani jiný pevně ukotvený prvek, který by zakryl zaostřený prvek. |
+| 2.5.1 | Pointer Gestures | A | 	Nevztahuje se	 | Žádná gesta. |
+| 2.5.2 | Pointer Cancellation | A | Splněno | Odkazy se aktivují standardně až po uvolnění tlačítka. |
+| 2.5.3 | Label in Name | A | Splněno | Viditelný text odkazů odpovídá jejich názvu. |
+| 2.5.4 | Motion Actuation | A | Nevztahuje se | Žádné ovládání pohybem zařízení. |
+| 2.5.7 | Dragging Movements (nové) | AA | Nevztahuje se | Na stránce není nic, co se ovládá tažením. |
+| 2.5.8 | Target Size (Minimum) (nové) | AA | Splněno	 | Řádky 47 a 48 v CSS |
 
 ### 3 Understandable (srozumitelnost)
 
