@@ -5,7 +5,7 @@
   --accent: #1061b1;
   --border: #d0d3d7;
   color-scheme: light dark;
-  --link: #0645ad;
+  --link: #006400;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
