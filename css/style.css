@@ -1,11 +1,12 @@
 :root {
+  --link: #c00000;
   --bg: #ffffff;
   --surface: #e8eaee;
   --text: #131418;
   --accent: #1061b1;
   --border: #d0d3d7;
   color-scheme: light dark;
-  --link: #0645ad;
+  
 }
 
 *, *::before, *::after { box-sizing: border-box; }
